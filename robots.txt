@@ -46,3 +46,7 @@ Allow: /
 Sitemap: https://murtadhaqahtan.github.io/layout-fixer-site/sitemap.xml
 Sitemap: https://murtadhaqahtan.github.io/rtl-text-fixer-site/sitemap.xml
 Sitemap: https://murtadhaqahtan.github.io/mic-mute-site/sitemap.xml
+Sitemap: https://murtadhaqahtan.github.io/cleanlock-site/sitemap.xml
+Sitemap: https://murtadhaqahtan.github.io/photoscrub-site/sitemap.xml
+Sitemap: https://murtadhaqahtan.github.io/sound-output-switcher-site/sitemap.xml
+Sitemap: https://murtadhaqahtan.github.io/sitemap.xml
