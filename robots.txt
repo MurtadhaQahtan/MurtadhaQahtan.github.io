@@ -49,4 +49,5 @@ Sitemap: https://murtadhaqahtan.github.io/mic-mute-site/sitemap.xml
 Sitemap: https://murtadhaqahtan.github.io/cleanlock-site/sitemap.xml
 Sitemap: https://murtadhaqahtan.github.io/photoscrub-site/sitemap.xml
 Sitemap: https://murtadhaqahtan.github.io/sound-output-switcher-site/sitemap.xml
+Sitemap: https://murtadhaqahtan.github.io/deadcenter-site/sitemap.xml
 Sitemap: https://murtadhaqahtan.github.io/sitemap.xml
